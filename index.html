@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Designer portfolio concept presented as an interactive digital exhibition."
+    />
+    <title>Your Name - Designer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="aurora" aria-hidden="true"></div>
+    <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true">
+      <span id="progressBar"></span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Go to homepage">
+        <span class="brand-mark">YN</span>
+        <span>Your Name Studio</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#stories">Stories</a>
+        <a href="#lab">Lab</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme">
+          Theme
+        </button>
+        <a class="btn btn-small magnetic" href="#contact">Start a project</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section reveal" id="home">
+        <div class="hero-copy-block">
+          <p class="eyebrow">Digital Exhibition / Vol. 01</p>
+          <h1>
+            I design
+            <span>stories with interfaces</span>
+            that people remember.
+          </h1>
+          <p class="hero-description">
+            Product + brand designer creating immersive systems for ambitious products. Currently
+            crafting experiences in <span id="roleCycle">product design</span>.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn magnetic" href="#work">Explore exhibits</a>
+            <button class="btn btn-ghost magnetic" id="surpriseBtn" type="button">
+              Surprise me
+            </button>
+          </div>
+          <ul class="hero-metrics" aria-label="Studio impact metrics">
+            <li><span>22</span> products launched</li>
+            <li><span>58%</span> avg growth on redesigned funnels</li>
+            <li><span>7</span> years crafting digital brands</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" id="heroParallax">
+          <div class="hero-card card-a">
+            <p>Current focus</p>
+            <h3>AI-native creative tooling</h3>
+          </div>
+          <div class="hero-card card-b">
+            <p>Now exploring</p>
+            <h3>Motion identity systems</h3>
+          </div>
+          <div class="hero-card card-c">
+            <p>Exhibition mode</p>
+            <h3>Day Studio / Night Studio</h3>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work reveal" id="work">
+        <div class="section-head">
+          <p class="eyebrow">Selected work</p>
+          <h2>Signature projects</h2>
+          <p>
+            Each project is framed as a room in the exhibition. Open one and follow the story from
+            challenge to measurable impact.
+          </p>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card magnetic" data-project-title="Lumen Commerce Rebrand">
+            <div class="project-visual visual-one" role="img" aria-label="Lumen project preview"></div>
+            <div class="project-content">
+              <p class="project-meta">Brand + Product System</p>
+              <h3>Lumen Commerce Rebrand</h3>
+              <p>Built a modular brand and checkout experience that increased conversion by 28%.</p>
+              <ul class="tag-list">
+                <li>Identity</li>
+                <li>UX</li>
+                <li>Motion</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card magnetic" data-project-title="Arcadia AI Companion">
+            <div class="project-visual visual-two" role="img" aria-label="Arcadia project preview"></div>
+            <div class="project-content">
+              <p class="project-meta">Product Design</p>
+              <h3>Arcadia AI Companion</h3>
+              <p>Designed a trust-first conversational UI that boosted onboarding completion by 41%.</p>
+              <ul class="tag-list">
+                <li>UX Strategy</li>
+                <li>Design Systems</li>
+                <li>Research</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card magnetic" data-project-title="Noir Festival Platform">
+            <div class="project-visual visual-three" role="img" aria-label="Noir project preview"></div>
+            <div class="project-content">
+              <p class="project-meta">Editorial Experience</p>
+              <h3>Noir Festival Platform</h3>
+              <p>Created an editorial-inspired ticketing flow with a 3x increase in returning visitors.</p>
+              <ul class="tag-list">
+                <li>Art Direction</li>
+                <li>Web Design</li>
+                <li>Storytelling</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card magnetic" data-project-title="Pulse Health Dashboard">
+            <div class="project-visual visual-four" role="img" aria-label="Pulse project preview"></div>
+            <div class="project-content">
+              <p class="project-meta">Data Product</p>
+              <h3>Pulse Health Dashboard</h3>
+              <p>Translated complex live data into calm interfaces for clinicians, reducing task time by 35%.</p>
+              <ul class="tag-list">
+                <li>Information Design</li>
+                <li>Prototyping</li>
+                <li>Accessibility</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section stories reveal" id="stories">
+        <div class="section-head">
+          <p class="eyebrow">Case-study rhythm</p>
+          <h2>How I work</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-panel">
+            <h3>01 / Decode</h3>
+            <p>
+              I map tension first: user goals, business pressure, technical boundaries. The right
+              frame unlocks better ideas.
+            </p>
+          </article>
+          <article class="story-panel">
+            <h3>02 / Compose</h3>
+            <p>
+              I prototype with typography, rhythm, and interaction in parallel. Form and function
+              evolve together, not in sequence.
+            </p>
+          </article>
+          <article class="story-panel">
+            <h3>03 / Amplify</h3>
+            <p>
+              I ship with measurable outcomes and iterate fast. Every release becomes raw material
+              for the next breakthrough.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section lab reveal" id="lab">
+        <div class="section-head">
+          <p class="eyebrow">Process lab</p>
+          <h2>Experiments in public</h2>
+        </div>
+        <div class="ticker" aria-hidden="true">
+          <div class="ticker-track">
+            Type systems / Motion studies / 3D interface tests / Generative visuals / Sonic UX /
+            Type systems / Motion studies / 3D interface tests / Generative visuals / Sonic UX /
+          </div>
+        </div>
+        <div class="lab-grid">
+          <article class="lab-card">
+            <h3>Kinetic Typography Series</h3>
+            <p>Poster experiments where type reacts to cursor velocity and ambient audio cues.</p>
+          </article>
+          <article class="lab-card">
+            <h3>Interface Sound Atlas</h3>
+            <p>Micro sound sketches exploring when silence, rhythm, and tone improve clarity.</p>
+          </article>
+          <article class="lab-card">
+            <h3>Composable Grid Engine</h3>
+            <p>Rapid layout tool for building editorial systems that adapt across product surfaces.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about reveal" id="about">
+        <div class="section-head">
+          <p class="eyebrow">Manifesto</p>
+          <h2>Design beliefs</h2>
+        </div>
+        <div class="about-layout">
+          <ul class="beliefs">
+            <li>
+              <strong>Clarity is generous.</strong>
+              <span>Interfaces should reduce anxiety and increase confidence.</span>
+            </li>
+            <li>
+              <strong>Emotion drives memory.</strong>
+              <span>People remember how products feel long after features are forgotten.</span>
+            </li>
+            <li>
+              <strong>Systems unlock speed.</strong>
+              <span>Great design scales when foundations are modular and intentional.</span>
+            </li>
+          </ul>
+          <aside class="about-card">
+            <p class="eyebrow">Mini bio</p>
+            <p>
+              I am Your Name, a multidisciplinary designer blending product design, brand systems,
+              and motion to craft high-contrast digital experiences.
+            </p>
+            <p>
+              Tools: Figma, Framer, Blender, After Effects, Webflow, and code-first prototyping.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section voices reveal" id="voices">
+        <div class="section-head">
+          <p class="eyebrow">Social proof</p>
+          <h2>What collaborators say</h2>
+        </div>
+        <div class="testimonial-grid">
+          <blockquote class="quote">
+            "A rare mix of strategic thinker and visual poet. The launch performance exceeded every
+            KPI we set."
+            <cite>- Product Lead, Arcadia</cite>
+          </blockquote>
+          <blockquote class="quote">
+            "Turned a vague brief into a cohesive system in weeks. Team velocity noticeably
+            improved."
+            <cite>- Engineering Manager, Lumen</cite>
+          </blockquote>
+          <blockquote class="quote">
+            "Every detail felt intentional, from typography to microinteractions. Our audience felt
+            the difference."
+            <cite>- Creative Director, Noir Festival</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section contact reveal" id="contact">
+        <p class="eyebrow">Contact</p>
+        <h2>Let us build something unforgettable.</h2>
+        <p>
+          Available for product design, visual systems, and experimental web collaborations.
+          Currently booking projects for Q2.
+        </p>
+        <div class="contact-actions">
+          <a class="btn magnetic" href="mailto:hello@yourname.design">hello@yourname.design</a>
+          <a class="btn btn-ghost magnetic" href="#" aria-label="Download resume">
+            Download resume
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Your Name Studio. Designed as a digital exhibition.</p>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
